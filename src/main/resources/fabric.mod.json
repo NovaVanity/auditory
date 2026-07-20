@@ -20,6 +20,9 @@
   "environment": "*",
 
   "entrypoints": {
+    "main": [
+      "net.sydokiddo.auditory.Auditory"
+    ]
   },
   "mixins": [
     "auditory.mixins.json"

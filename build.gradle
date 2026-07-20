@@ -15,7 +15,9 @@ sourceSets {
 	main {
 		java {
 			// TEMP(port): staged re-inclusion of unported packages, see PORTING.md
-			exclude 'net/sydokiddo/**'
+			exclude 'net/sydokiddo/auditory/mixin/**'
+			exclude 'net/sydokiddo/auditory/AuditoryClient.java'
+			exclude 'net/sydokiddo/auditory/misc/config/ModMenuCompatibility.java'
 		}
 	}
 }
